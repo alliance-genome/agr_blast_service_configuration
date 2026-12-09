@@ -13,13 +13,13 @@
       "version": "production"
     },
     {
-      "uri": "https://zfin.org/downloads/RNASequences.fa.gz",
+      "uri": "https://zfin.org/downloads/zfin_cdna_seq.fa.gz",
       "blast_title": "ZFIN RNA/cDNA",
-      "description": "Everything ZFIN searches for 'ZFIN RNA/cDNA': ZFIN cDNA sequences (GenBank mRNA and RefSeq RNA linked to ZFIN genes), ZFIN genes with expression, Vega ZFIN transcripts, unreleased RNA annotations, published RNA and Ensembl transcripts linked to ZFIN genes. ZFIN BLAST library RNASequences.",
+      "description": "Everything ZFIN searches for 'ZFIN RNA/cDNA': ZFIN cDNA sequences (GenBank mRNA and RefSeq RNA linked to ZFIN genes), ZFIN genes with expression, Vega ZFIN transcripts, unreleased RNA annotations, published RNA and Ensembl transcripts linked to ZFIN genes. ZFIN BLAST library RNASequences. Pointing at zfin_cdna_seq.fa.gz until ZFIN's daily export publishes the grouped RNASequences.fa.gz, which 404s today: that file is the full group and this one is the cDNA member of it, so this entry searches less than ZFIN does until the swap, and builds.",
       "seqcol_type": "ZFIN RNA/cDNA",
       "genus": "Danio",
       "species": "rerio",
-      "md5sum": "PENDING-EXPORT",
+      "md5sum": "866052f71e1dd13edc050a3719f50ab7",
       "seqtype": "nucl",
       "taxon_id": "NCBITaxon:7955",
       "version": "production"
@@ -73,13 +73,13 @@
       "version": "production"
     },
     {
-      "uri": "https://zfin.org/downloads/zfin_miRNA_stemloop.fa.gz",
+      "uri": "https://zfin.org/downloads/LoadedMicroRNAStemLoop.fa.gz",
       "blast_title": "miRNA Stem Loop",
-      "description": "MicroRNA stem-loop sequences, loaded and curated, including loaded fish stem loops. ZFIN BLAST library zfin_miRNA_stemloop.",
+      "description": "MicroRNA stem-loop sequences, loaded and curated, including loaded fish stem loops. ZFIN BLAST library zfin_miRNA_stemloop. Pointing at LoadedMicroRNAStemLoop.fa.gz until ZFIN's daily export publishes zfin_miRNA_stemloop.fa.gz, which 404s today. 336 records, median 87 nt, each defline carrying LoadedMicroRNAStemLoop.",
       "seqcol_type": "ZFIN MicroRNA Sequences",
       "genus": "Danio",
       "species": "rerio",
-      "md5sum": "PENDING-EXPORT",
+      "md5sum": "805e66cfca0553f066034f20cbbec370",
       "seqtype": "nucl",
       "taxon_id": "NCBITaxon:7955",
       "version": "production"
