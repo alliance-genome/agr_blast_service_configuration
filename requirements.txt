@@ -8,5 +8,5 @@ packaging==23.1
 pathspec==0.11.1
 platformdirs==3.6.0
 pyrsistent==0.19.3
-PyYAML==6.0
+PyYAML==6.0.2
 tomli==2.0.1
